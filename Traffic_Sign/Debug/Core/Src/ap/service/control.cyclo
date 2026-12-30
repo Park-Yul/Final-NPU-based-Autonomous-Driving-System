@@ -1,0 +1,7 @@
+../Core/Src/ap/service/control.c:56:6:control_init	1
+../Core/Src/ap/service/control.c:68:6:control_task	9
+../Core/Src/ap/service/control.c:102:6:HAL_TIM_PeriodElapsedCallback	3
+../Core/Src/ap/service/control.c:108:13:signal_set	2
+../Core/Src/ap/service/control.c:122:13:signal_toggle	1
+../Core/Src/ap/service/control.c:126:13:auto_start	2
+../Core/Src/ap/service/control.c:136:13:mode_toggle	3
